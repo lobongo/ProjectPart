@@ -1,0 +1,81 @@
+body{
+	background:#f1f5f1;
+	font-family:Arial,sans-serif;
+	margin:0;
+	text-align:center;
+	color:#222}h1{background:#236b45;
+	color:white;
+	padding:20px;
+	margin:0
+}
+h2{
+	color:#236b45
+}
+form,
+.confirm-box{
+	background:white;
+	width:450px;
+	max-width:90%;
+	margin:20px auto;
+	padding:25px;
+	border-radius:10px;
+	box-shadow:0 0 10px #bbb;
+	text-align:left;
+	box-sizing:border-box
+}
+label{
+	display:block;
+	margin:12px 0 5px;
+	font-weight:bold
+}
+input,select{
+	width:100%;
+	padding:10px;
+	box-sizing:border-box;
+	border:1px solid #aaa;
+	border-radius:5px;
+	margin-bottom:8px
+}
+input[type=checkbox]{
+	width:auto
+}
+button{
+	background:#236b45;
+	color:white;
+	padding:12px 20px;
+	border:0;
+	border-radius:5px;
+	cursor:pointer;
+	margin-top:12px
+}
+button:hover{
+	background:#174b30
+}
+.errors{
+	color:red;
+	background:#fff;
+	padding:10px;
+	display:inline-block;
+	text-align:left
+}
+table{
+	border-collapse:collapse;
+	width:95%;
+	margin:20px auto;
+	background:white
+}
+td,th{
+	border:1px solid #bbb;
+	padding:9px
+}
+th{
+	background:#236b45;
+	color:white
+}
+a{
+	color:#236b45;
+	margin:10px
+} 
+.confirm-box{
+	text-align:center
+}
